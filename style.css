@@ -606,3 +606,98 @@ css
     margin-top: auto;
     align-self: center;
 }
+
+/* ALINEAR TODAS LAS TARJETAS DE PIJAMAS */
+
+#catalogo {
+    align-items: stretch;
+}
+
+#catalogo .producto {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* Todas las imágenes principales del mismo tamaño */
+
+#catalogo .producto > img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+/* Alinear los botones de compra */
+
+#catalogo .producto .btn-comprar {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+
+/* ALINEAR LAS TARJETAS DE OTRAS CATEGORÍAS */
+
+.otras-categorias .grid-categorias {
+    align-items: stretch;
+}
+
+.otras-categorias .card-categoria {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* Todas las imágenes de categorías del mismo tamaño */
+
+.otras-categorias .card-categoria img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Alinear los nombres de las categorías */
+
+.otras-categorias .card-categoria h3 {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* ALINEAR TARJETAS DE PIJAMAS */
+
+#catalogo {
+    align-items: stretch;
+}
+
+#catalogo .producto {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* Imágenes principales */
+
+#catalogo .producto > img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+}
+
+/* Alinear todos los botones */
+
+#catalogo .producto .btn-comprar {
+    margin-top: auto;
+    margin-bottom: 0;
+    align-self: center;
+}
+
+/* Reducir espacios entre descripciones */
+
+#catalogo .producto p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}

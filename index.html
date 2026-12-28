@@ -2,99 +2,816 @@
 <html lang="es">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>PULGASS.CO</title>
+    <title>PULGASS.CO | Pijamas</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+    <style>
+        .inicio-pulgas {
+            text-align: center;
+            padding: 28px 16px;
+        }
+
+        .inicio-pulgas .logo {
+            max-width: 180px;
+            width: 65%;
+            height: auto;
+        }
+
+        .inicio-pulgas h1 {
+            margin: 12px 0 4px;
+        }
+
+        .inicio-pulgas p {
+            margin: 0;
+        }
+
+        .otras-categorias {
+            padding: 30px 16px;
+            text-align: center;
+        }
+
+        .otras-categorias .grid-categorias {
+            max-width: 900px;
+            margin: 20px auto;
+        }
+
+        .otras-categorias img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<section class="hero">
+    <div class="header-categoria">
 
-    <div class="hero-contenido">
+        <img src="img/logo/logo-Photoroom.png"
+             alt="Pulgass"
+             class="logo-categoria">
 
+        <h1>PIJAMAS</h1>
+
+    </div>
+
+    <header class="inicio-pulgas">
         <img src="img/logo/logo-Photoroom.png" alt="Pulgass" class="logo">
-        
-    </div>
+        <h1>Nuestras pijamas</h1>
+        <p>Encuentra tu favorita y elige tu estampado.</p>
+    </header>
 
-</section>
+    <section class="productos" id="catalogo">
 
-<section class="categorias">
+        <!-- PIJAMA CLÁSICA TALLA S -->
 
-    <h2>Explora nuestras categorías</h2>
+        <div class="producto">
 
-    <div class="grid-categorias">
+            <img id="shorts" loading="lazy" src="img/pijamas/shorts/1.png">
 
-        <a href="pijamas.html" class="card-categoria">
+            <h2>CLASICA TALLA S</h2>
 
-            <img src="img/pijamas/batolasatin/1.jpg" alt="Pijamas">
+            <p class="precio">$25.000</p>
 
-            <h3> PIJAMAS </h3>
+            <div class="estampados">
 
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/1.png')" src="img/pijamas/shorts/1.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/2.png')" src="img/pijamas/shorts/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/3.png')" src="img/pijamas/shorts/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/4.png')" src="img/pijamas/shorts/4.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/5.png')" src="img/pijamas/shorts/5.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/6.png')" src="img/pijamas/shorts/6.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/7.png')" src="img/pijamas/shorts/7.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/8.png')" src="img/pijamas/shorts/8.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/9.png')" src="img/pijamas/shorts/9.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/11.png')" src="img/pijamas/shorts/11.png">
+
+                <img loading="lazy" onclick="cambiarColor('shorts','img/pijamas/shorts/14.png')" src="img/pijamas/shorts/14.png">
+
+            </div>
+
+            <p>🧵 Tela Piel durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20CLASICA%20TALLA%20S" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA CLÁSICA TALLA M -->
+
+        <div class="producto">
+
+            <img id="shortm" loading="lazy" src="img/pijamas/shortm/5.png">
+
+            <h2>CLASICA TALLA M</h2>
+
+            <p class="precio">$25.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/5.png')" src="img/pijamas/shortm/5.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/12.png')" src="img/pijamas/shortm/12.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/21.png')" src="img/pijamas/shortm/21.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/22.png')" src="img/pijamas/shortm/22.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/26.png')" src="img/pijamas/shortm/26.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/1.jpeg')" src="img/pijamas/shortm/1.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/2.jpeg')" src="img/pijamas/shortm/2.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/3.jpeg')" src="img/pijamas/shortm/3.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortm','img/pijamas/shortm/4.jpeg')" src="img/pijamas/shortm/4.jpeg">
+
+            </div>
+
+            <p>🧵 Tela Piel durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20CLASICA%20TALLA%20M" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA TALLA S/M -->
+
+        <div class="producto">
+
+            <img id="cortasm" loading="lazy" src="img/pijamas/cortasm/1.jpeg">
+
+            <h2>TALLA S/M</h2>
+
+            <p class="precio">$25.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/1.jpeg')" src="img/pijamas/cortasm/1.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/2.jpeg')" src="img/pijamas/cortasm/2.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/3.jpeg')" src="img/pijamas/cortasm/3.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/4.jpeg')" src="img/pijamas/cortasm/4.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/5.jpeg')" src="img/pijamas/cortasm/5.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortasm','img/pijamas/cortasm/7.png')" src="img/pijamas/cortasm/7.png">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20TALLA%20S/M" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA CLÁSICA TALLA L -->
+
+        <div class="producto">
+
+            <img id="shortl" loading="lazy" src="img/pijamas/shortl/1.png">
+
+            <h2>CLASICA TALLA L</h2>
+
+            <p class="precio">$25.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/25.png')" src="img/pijamas/shortl/25.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/3.png')" src="img/pijamas/shortl/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/6.png')" src="img/pijamas/shortl/6.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/2.png')" src="img/pijamas/shortl/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/7.png')" src="img/pijamas/shortl/7.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/1.png')" src="img/pijamas/shortl/1.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/10.png')" src="img/pijamas/shortl/10.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/12.png')" src="img/pijamas/shortl/12.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/13.png')" src="img/pijamas/shortl/13.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/14.png')" src="img/pijamas/shortl/14.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/15.png')" src="img/pijamas/shortl/15.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/16.png')" src="img/pijamas/shortl/16.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/19.png')" src="img/pijamas/shortl/19.png">
+
+                <img loading="lazy" onclick="cambiarColor('shortl','img/pijamas/shortl/24.png')" src="img/pijamas/shortl/24.png">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20CLASICA%20TALLA%20L" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA CLÁSICA TALLA XL -->
+
+        <div class="producto">
+
+            <img id="shortxl" loading="lazy" src="img/pijamas/shortxl/13.jpeg">
+
+            <h2>CLASICA TALLA XL</h2>
+
+            <p class="precio">$25.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('shortxl','img/pijamas/shortxl/13.jpeg')" src="img/pijamas/shortxl/13.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortxl','img/pijamas/shortxl/15.jpeg')" src="img/pijamas/shortxl/15.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortxl','img/pijamas/shortxl/16.jpeg')" src="img/pijamas/shortxl/16.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortxl','img/pijamas/shortxl/17.jpeg')" src="img/pijamas/shortxl/17.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('shortxl','img/pijamas/shortxl/18.jpeg')" src="img/pijamas/shortxl/18.jpeg">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20CLASICA%20TALLA%20XL" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA TALLA L/XL -->
+
+        <div class="producto">
+
+            <img id="cortalxl" loading="lazy" src="img/pijamas/cortalxl/1.jpeg">
+
+            <h2>TALLA L/XL</h2>
+
+            <p class="precio">$25.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/1.jpeg')" src="img/pijamas/cortalxl/1.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/2.jpeg')" src="img/pijamas/cortalxl/2.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/3.jpeg')" src="img/pijamas/cortalxl/3.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/4.jpeg')" src="img/pijamas/cortalxl/4.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/5.jpeg')" src="img/pijamas/cortalxl/5.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/1.png')" src="img/pijamas/cortalxl/1.png">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/2.png')" src="img/pijamas/cortalxl/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/3.png')" src="img/pijamas/cortalxl/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/4.png')" src="img/pijamas/cortalxl/4.png">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/5.png')" src="img/pijamas/cortalxl/5.png">
+
+                <img loading="lazy" onclick="cambiarColor('cortalxl','img/pijamas/cortalxl/6.png')" src="img/pijamas/cortalxl/6.png">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20TALLA%20L/XL" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMAS DE SATIN -->
+
+        <div class="producto">
+
+            <img id="satin" loading="lazy" src="img/pijamas/satin/2.png">
+
+            <h2>PIJAMAS DE SATIN</h2>
+
+            <p class="precio">$45.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('satin','img/pijamas/satin/2.png')" src="img/pijamas/satin/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('satin','img/pijamas/satin/3.png')" src="img/pijamas/satin/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('satin','img/pijamas/satin/4.png')" src="img/pijamas/satin/4.png">
+
+            </div>
+
+            <p>TELA SATIN</p>
+            <p>🧵 TALLAS S/M - L - XL</p>
+            <p>✨ Varios colores disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PIJAMAS%20DE%20SATIN" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMAS DE SATIN ESTAMPADAS -->
+
+        <div class="producto">
+
+            <img id="satinestampada" loading="lazy" src="img/pijamas/satinestampada/lotso.png">
+
+            <h2>PIJAMAS DE SATIN ESTAMPADAS</h2>
+
+            <p class="precio">$55.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/lotso.png')" src="img/pijamas/satinestampada/lotso.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/gruñon.png')" src="img/pijamas/satinestampada/gruñon.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/rositafresita.png')" src="img/pijamas/satinestampada/rositafresita.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/jorge.png')" src="img/pijamas/satinestampada/jorge.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/puntos.png')" src="img/pijamas/satinestampada/puntos.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/rayasrosada.png')" src="img/pijamas/satinestampada/rayasrosada.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/rayasazul.png')" src="img/pijamas/satinestampada/rayasazul.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/roja.png')" src="img/pijamas/satinestampada/roja.png">
+
+                <img loading="lazy" onclick="cambiarColor('satinestampada','img/pijamas/satinestampada/snoopy.png')" src="img/pijamas/satinestampada/snoopy.png">
+
+            </div>
+
+            <p>TELA SATIN</p>
+            <p>🧵 TALLAS S/M Y L/XL</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PIJAMAS%20DE%20SATIN%20ESTAMPADAS" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- CAPRI TALLA ÚNICA -->
+
+        <div class="producto">
+
+            <img id="capriu" loading="lazy" src="img/pijamas/capriu/2.jpg">
+
+            <h2>CAPRI TALLA UNICA</h2>
+
+            <p class="precio">$30.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('capriu','img/pijamas/capriu/1.jpg')" src="img/pijamas/capriu/1.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('capriu','img/pijamas/capriu/2.jpg')" src="img/pijamas/capriu/2.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('capriu','img/pijamas/capriu/3.jpg')" src="img/pijamas/capriu/3.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('capriu','img/pijamas/capriu/4.jpg')" src="img/pijamas/capriu/4.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('capriu','img/pijamas/capriu/5.jpg')" src="img/pijamas/capriu/5.jpg">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20CAPRI%20TALLA%20UNICA" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PANTALÓN TALLA ÚNICA -->
+
+        <div class="producto">
+
+            <img id="pantalonu" loading="lazy" src="img/pijamas/pantalonu/1.png">
+
+            <h2>PANTALON TALLA UNICA</h2>
+
+            <p class="precio">$35.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonu','img/pijamas/pantalonu/3.png')" src="img/pijamas/pantalonu/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonu','img/pijamas/pantalonu/5.png')" src="img/pijamas/pantalonu/5.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonu','img/pijamas/pantalonu/1.png')" src="img/pijamas/pantalonu/1.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonu','img/pijamas/pantalonu/2.png')" src="img/pijamas/pantalonu/2.png">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PANTALON%20TALLA%20UNICA" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PANTALÓN TALLA M -->
+
+        <div class="producto">
+
+            <img id="pantalonm" loading="lazy" src="img/pijamas/pantalonm/8.jpeg">
+
+            <h2>PANTALON TALLA M</h2>
+
+            <p class="precio">$35.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/2.png')" src="img/pijamas/pantalonm/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/4.png')" src="img/pijamas/pantalonm/4.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/7.png')" src="img/pijamas/pantalonm/7.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/5.jpeg')" src="img/pijamas/pantalonm/5.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/6.jpeg')" src="img/pijamas/pantalonm/6.jpeg">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonm','img/pijamas/pantalonm/8.jpeg')" src="img/pijamas/pantalonm/8.jpeg">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PANTALON%20TALLA%20M" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PANTALÓN TALLA L -->
+
+        <div class="producto">
+
+            <img id="pantalonl" loading="lazy" src="img/pijamas/pantalonl/1.jpeg">
+
+            <h2>PANTALON TALLA L</h2>
+
+            <p class="precio">$35.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/2.png')" src="img/pijamas/pantalonl/2.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/3.png')" src="img/pijamas/pantalonl/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/5.png')" src="img/pijamas/pantalonl/5.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/6.png')" src="img/pijamas/pantalonl/6.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/7.png')" src="img/pijamas/pantalonl/7.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/8.png')" src="img/pijamas/pantalonl/8.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonl','img/pijamas/pantalonl/1.jpeg')" src="img/pijamas/pantalonl/1.jpeg">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PANTALON%20TALLA%20L" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PANTALÓN TALLA XL -->
+
+        <div class="producto">
+
+            <img id="pantalonxl" loading="lazy" src="img/pijamas/pantalonxl/1.png">
+
+            <h2>PANTALON TALLA XL</h2>
+
+            <p class="precio">$35.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/1.png')" src="img/pijamas/pantalonxl/1.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/3.png')" src="img/pijamas/pantalonxl/3.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/4.png')" src="img/pijamas/pantalonxl/4.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/7.png')" src="img/pijamas/pantalonxl/7.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/8.png')" src="img/pijamas/pantalonxl/8.png">
+
+                <img loading="lazy" onclick="cambiarColor('pantalonxl','img/pijamas/pantalonxl/9.png')" src="img/pijamas/pantalonxl/9.png">
+
+            </div>
+
+            <p>🧵 Tela Piel Durazno</p>
+            <p>✨ Varios estampados disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PANTALON%20TALLA%20XL" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- BATOLA PIEL DE DURAZNO -->
+
+        <div class="producto">
+
+            <img id="batoladurazno" loading="lazy" src="img/pijamas/batoladurazno/2.jpg">
+
+            <h2>BATOLA PIEL DE DURAZNO</h2>
+
+            <p class="precio">$35.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('batoladurazno','img/pijamas/batoladurazno/1.jpg')" src="img/pijamas/batoladurazno/1.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('batoladurazno','img/pijamas/batoladurazno/2.jpg')" src="img/pijamas/batoladurazno/2.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('batoladurazno','img/pijamas/batoladurazno/3.jpg')" src="img/pijamas/batoladurazno/3.jpg">
+
+            </div>
+
+            <p>🧵 TALLA UNICA</p>
+            <p>SEDE DESDE TALLA S HASTA XL</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20BATOLA%20PIEL%20DE%20DURAZNO" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- BATOLA SATIN -->
+
+        <div class="producto">
+
+            <img id="batolasatin" loading="lazy" src="img/pijamas/batolasatin/1.jpg">
+
+            <h2>BATOLA SATIN</h2>
+
+            <p class="precio">$45.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('batolasatin','img/pijamas/batolasatin/1.jpg')" src="img/pijamas/batolasatin/1.jpg">
+
+            </div>
+
+            <p>🧵 TALLA XL</p>
+            <p>COLOR NEGRO</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20BATOLA%20SATIN" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- BATOLA SEÑORERA -->
+
+        <div class="producto">
+
+            <img id="batolasenorera" loading="lazy" src="img/pijamas/batolasenorera/1.jpg">
+
+            <h2>BATOLA SEÑORERA</h2>
+
+            <p class="precio">$30.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('batolasenorera','img/pijamas/batolasenorera/1.jpg')" src="img/pijamas/batolasenorera/1.jpg">
+
+            </div>
+
+            <p>TELA PIEL DE DURAZNO</p>
+            <p>🧵 TALLA UNICA</p>
+            <p>SEDE DESDE TALLA S HASTA XL</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20BATOLA%20SE%C3%91ORERA" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA ESTAMPADA DE PANTALÓN -->
+
+        <div class="producto">
+
+            <img id="estampada" loading="lazy" src="img/pijamas/estampada/1.png">
+
+            <h2>PIJAMA ESTAMPADA DE PANTALON</h2>
+
+            <p class="precio">$50.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('estampada','img/pijamas/estampada/1.png')" src="img/pijamas/estampada/1.png">
+
+            </div>
+
+            <p>TELA CREPÉ</p>
+            <p>🧵 TALLA L</p>
+            <p>✨</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PIJAMA%20ESTAMPADA%20DE%20PANTALON" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- PIJAMA DE BOTONES -->
+
+        <div class="producto">
+
+            <img id="chiquitas" loading="lazy" src="img/pijamas/chiquitas/3.jpg">
+
+            <h2>PIJAMA DE BOTONES</h2>
+
+            <p class="precio">$80.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('chiquitas','img/pijamas/chiquitas/3.jpg')" src="img/pijamas/chiquitas/3.jpg">
+
+            </div>
+
+            <p>TELA PIEL DE DURAZNO</p>
+            <p>🧵 TALLA M</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20PIJAMA%20DE%20BOTONES" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+
+        <!-- ANTIFAZ PARA DORMIR -->
+
+        <div class="producto">
+
+            <img id="antifaz" loading="lazy" src="img/pijamas/antifaz/1.jpg">
+
+            <h2>ANTIFAZ PARA DORMIR</h2>
+
+            <p class="precio">$15.000</p>
+
+            <div class="estampados">
+
+                <img loading="lazy" onclick="cambiarColor('antifaz','img/pijamas/antifaz/2.jpg')" src="img/pijamas/antifaz/2.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('antifaz','img/pijamas/antifaz/3.jpg')" src="img/pijamas/antifaz/3.jpg">
+
+                <img loading="lazy" onclick="cambiarColor('antifaz','img/pijamas/antifaz/1.jpg')" src="img/pijamas/antifaz/1.jpg">
+
+            </div>
+
+            <p>TELA SATIN</p>
+            <p>🧵 TALLA UNICA</p>
+            <p>✨ Varios colores disponibles</p>
+
+            <a class="btn-comprar" href="https://wa.me/573015363080?text=Hola%2C%20me%20interesa%3A%20ANTIFAZ%20PARA%20DORMIR" target="_blank">
+                Comprar
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- OTRAS CATEGORÍAS -->
+
+    <section class="categorias otras-categorias">
+
+        <h2>También tenemos</h2>
+
+        <div class="grid-categorias">
+
+            <a href="pantuflas.html" class="card-categoria">
+
+                <img src="img/pantuflas/1.jpeg" alt="Pantuflas">
+
+                <h3>PANTUFLAS</h3>
+
+            </a>
+
+
+            <a href="bodys.html" class="card-categoria">
+
+                <img src="img/bodys/rayas.jpeg" alt="Bodys">
+
+                <h3>BODYS</h3>
+
+            </a>
+
+
+            <a href="gorras.html" class="card-categoria">
+
+                <img src="img/gorrass.jpeg" alt="Gorras">
+
+                <h3>GORRAS</h3>
+
+            </a>
+
+
+            <a href="victorias.html" class="card-categoria">
+
+                <img src="img/VICTORIAS SECRET/duochiffon.jpeg" alt="Victoria's Secret">
+
+                <h3>VICTORIA'S SECRET</h3>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <a href="https://wa.me/573015363080" target="_blank" class="btn-whatsapp">
+            WhatsApp
         </a>
 
-        <a href="pantuflas.html" class="card-categoria">
-
-            <img src="img/pantuflas/1.jpeg" alt="Pantuflas">
-
-            <h3> PANTUFLAS </h3>
-
+        <a href="https://instagram.com/pulgass.co" target="_blank" class="btn-instagram">
+            Instagram
         </a>
 
-        <a href="bodys.html" class="card-categoria">
-
-            <img src="img/bodys/rayas.jpeg" alt="Bolsos">
-
-            <h3> BODYS </h3>
-
+        <a href="https://www.tiktok.com/@pulgass.co" target="_blank" class="btn-tiktok">
+            TikTok
         </a>
 
-        <a href="gorras.html" class="card-categoria">
+        <p>© 2026 PULGASS.CO</p>
 
-            <img src="img/gorrass.jpeg" alt="Gorras">
-
-            <h3> GORRAS</h3>
-
-        </a>
-
-        <a href="victorias.html" class="card-categoria">
-
-            <img src="img/victoria.webp" alt="Victoria Secret">
-
-            <h3> VICTORIA'S SECRET</h3>
-
-        </a>
-
-    </div>
-
-</section>
-
-<footer>
-
-    <a href="https://wa.me/573015363080" target="_blank" class="btn-whatsapp">
-        WhatsApp
-    </a>
-
-    <a href="https://instagram.com/pulgass.co" target="_blank" class="btn-instagram">
-        Instagram
-    </a>
-
-    <a href="https://www.tiktok.com/@pulgass.co" target="_blank" class="btn-tiktok">
-        TikTok
-    </a>
-
-    <p>
-        © 2026 PULGASS.CO
-    </p>
-
-</footer>
+    </footer>
 
 </body>
 
