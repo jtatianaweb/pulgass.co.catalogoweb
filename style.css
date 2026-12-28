@@ -701,3 +701,82 @@ css
     margin-top: 5px;
     margin-bottom: 5px;
 }
+
+/* FONDO DE LA PÁGINA */
+
+body {
+    background-image: url("img/banner/banner.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+/* FONDO DE LAS TARJETAS DE PIJAMAS */
+
+#catalogo .producto {
+    background-color: white;
+}
+
+
+/* FONDO DE LAS DEMÁS CATEGORÍAS */
+
+.otras-categorias .card-categoria {
+    background-color: white;
+}
+
+/* TARJETAS ELEGANTES DE PRODUCTOS */
+
+#catalogo .producto {
+    background: #ffffff;
+
+    border: 1px solid #e8d5c8;
+
+    border-radius: 30px;
+
+    box-shadow: 0 8px 20px rgba(111, 66, 45, 0.10);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+
+#catalogo .producto:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px rgba(111, 66, 45, 0.18);
+
+    border-color: #b56a46;
+}
+
+/* Separación entre tarjetas */
+
+#catalogo {
+    gap: 30px;
+}
+
+/* TARJETAS DE OTRAS CATEGORÍAS */
+
+.otras-categorias .card-categoria {
+    background: #ffffff;
+
+    border: 1px solid #e8d5c8;
+
+    border-radius: 30px;
+
+    box-shadow: 0 8px 20px rgba(111, 66, 45, 0.10);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+}
+
+.otras-categorias .card-categoria:hover {
+    transform: translateY(-6px);
+
+    border-color: #b56a46;
+}
